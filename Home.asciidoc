@@ -1,0 +1,6 @@
+= Slackdump Wiki
+
+Authentication topics:
+
+* https://github.com/rusq/slackdump/wiki/EZ-Login-3000[EZ-Login 3000]
+
