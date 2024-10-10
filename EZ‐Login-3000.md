@@ -1,13 +1,15 @@
-# EZ-Login 3000
-
 EZ-Login 3000 is a funny name for a process that let's you log in to
 Slack Workspace using the browser, in contrast to manually extracting
 token and authentication cookies.  It is also the only way to
-authenticate with Single-Sign-On.
+authenticate with Single-Sign-On.  It uses the Chromium-compatible
+browser in conjunction with brilliant [rod] and [playwright] libraries
+to automate the process.
+
+You will need Linux, macOS or Windows to use EZ-Login 3000.
 
 The high level process of login is the following:
 
-For Slackdump v2.5.13 and above:
+For Slackdump v2.5.13 and above (but not v3):
 
 1. Run slackdump.
 2. Choose the desired dump mode and enter required parameters.  Once
@@ -62,7 +64,6 @@ To log in with Google do the following:
    the "open Slack in your browser" and close the browser.
 5. You're authenticated.
 
-
 ### Apple
 See "Email (manual)".
 
@@ -71,3 +72,29 @@ See "Email (manual)".
 
 ### Other
 See "Email (manual)".
+
+## Supported browsers
+For [rod], only Chromium family browsers are supported:
+- Google Chrome
+- Brave
+- Microsoft Edge
+- Chromium
+
+For [playwright]:
+- Firefox
+- Chromium
+
+Unsupported browsers:
+- Every other browser not listed above.
+
+# Advanced topics
+
+## Using playwright instead of rod
+To use playwright instead of rod, use the `-legacy-browser` flag.  For
+example to start playwright's Firefox browser:
+```
+slackdump -legacy-browser -browser firefox -list-users
+```
+
+[rod]: https://github.com/go-rod/rod
+[playwright]: https://github.com/playwright-community/playwright-go
