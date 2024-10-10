@@ -1,4 +1,4 @@
-image::images/auth/ez_login.png[EZ Login]
+image::images/auth/ez-login.png[EZ Login]
 
 EZ-Login 3000 is a funny name for a process that let's you log in to
 Slack Workspace using the browser, in contrast to manually extracting
