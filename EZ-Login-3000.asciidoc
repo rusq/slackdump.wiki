@@ -80,6 +80,7 @@ See "Email (manual)".
 
 == Supported browsers
 For rod, only Chromium family browsers are supported:
+
 * Google Chrome;
 * Brave;
 * Microsoft Edge;
