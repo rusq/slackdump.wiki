@@ -32,7 +32,8 @@ The Method selection looks similar to this:
 
 ![Method Selection Menu](images/auth/method_selection_8.png)
 
-Use your cursor keys to select the desired method and press Enter or Return to select.
+Use your cursor keys to select the desired method and press Enter or
+Return to select.
 
 ### Email (manual)
 In this mode, the browser is opened on the login page of the selected
@@ -46,7 +47,8 @@ Slackauth will use a headless browser to login for you.
 
 ### Google
 Google authentication requires the Chrome compatible browser that you
-usually use for your day-to-day tasks.  The following browsers are supported:
+usually use for your day-to-day tasks.  The following browsers are
+supported:
 
 - Google Chrome
 - Brave
