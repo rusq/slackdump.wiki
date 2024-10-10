@@ -6,9 +6,9 @@ token and authentication cookies.  It is also the only way to
 authenticate with Single-Sign-On.  It uses the Chromium-compatible
 browser in conjunction with brilliant https://github.com/go-rod/rod[rod]
 and https://github.com/playwright-community/playwright-go[playwright]
-libraries to automate the process.
+libraries to automate the process.  Default library is "rod".
 
-You will need Linux, macOS or Windows to use EZ-Login 3000.
+NOTE: You will need Linux, macOS or Windows to use EZ-Login 3000.
 
 The high level process of login is the following:
 
@@ -79,8 +79,7 @@ See "Email (manual)".
 See "Email (manual)".
 
 == Supported browsers
-For [rod], only Chromium family browsers are supported:
-
+For rod, only Chromium family browsers are supported:
 * Google Chrome;
 * Brave;
 * Microsoft Edge;
