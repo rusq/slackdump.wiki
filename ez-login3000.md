@@ -23,11 +23,14 @@ For Slackdump v2.5.13 and above:
      empty window for the duration of the login).
 6. Slackdump executes.
 
+There are several ways of authentication, which are covered below.
+
+## Login Methods
 The Method selection looks similar to this:
 
 ![Method Selection Menu](images/auth/method_selection_8.png)
 
-There are several ways of authentication, which are covered below.
+Use your cursor keys to select the desired method and press Enter or Return to select.
 
 ### Email (manual)
 In this mode, the browser is opened on the login page of the selected
