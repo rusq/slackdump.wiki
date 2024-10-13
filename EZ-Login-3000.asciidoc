@@ -23,7 +23,10 @@ NOTE: You will need Linux, macOS or Windows to use EZ-Login 3000.
 
 === For Slackdump v3.X.X
 
-. Run +slackdump workspace new <workspace_name>+ to login into new workspace.
+. Run  to login into new workspace.
+[source]
+slackdump workspace new <workspace_name>
+
 . Go to <<login-flow,Login Flow>>
 
 === Login Flow
@@ -37,10 +40,6 @@ NOTE: You will need Linux, macOS or Windows to use EZ-Login 3000.
      empty window for the duration of the login).
 . Slackdump executes.
 
-For v3.0.0 and above:
-
-. Run +slackdump workspace new <workspace_name>+ to login into new workspace.
-. Co
 
 There are several ways of authentication, which are covered below.
 
