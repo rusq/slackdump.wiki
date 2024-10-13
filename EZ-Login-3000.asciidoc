@@ -73,6 +73,7 @@ supported:
 
 
 To log in with Google do the following:
+
 . If your current browser is open, close it completely (Press Alt+F4
   on Windows, or in Linux; press Cmd+Q on MacOS).
 . Choose "Google" in the EZ-Login method selection.  The browser will
