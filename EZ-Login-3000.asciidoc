@@ -19,12 +19,12 @@ NOTE: You will need Linux, macOS or Windows to use EZ-Login 3000.
   finished, Slackdump will execute.  If you're already logged in,
   this is the last step.  If you haven't logged in yet, continue.
 . Type in the name or URL of your Slack Workspace.
-. Go to #login-flow[Login]
+. Go to <<login-flow,Login Flow>>
 
 === For Slackdump v3.X.X
 
 . Run +slackdump workspace new <workspace_name>+ to login into new workspace.
-. Go to #login-flow[Login]
+. Go to <<login-flow,Login Flow>>
 
 === Login Flow
 
