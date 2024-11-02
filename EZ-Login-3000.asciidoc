@@ -123,5 +123,5 @@ To do the same in v3:
 
 [source,sh]
 ----
-slackdump list users -browser firefox -legacy-browser
+slackdump workspace new -browser firefox -legacy-browser <your workspace name>
 ----
