@@ -23,7 +23,7 @@ NOTE: You will need Linux, macOS or Windows to use EZ-Login 3000.
 
 === For Slackdump v3.X.X
 
-. Run  to login into new workspace.
+. Run the following command to login into new workspace:
 [source]
 slackdump workspace new <workspace_name>
 
@@ -51,66 +51,58 @@ image::images/auth/method_selection_8.png[Method Selection Menu]
 Use your cursor keys to select the desired method and press Enter or
 Return to select.
 
-=== Email (manual)
+=== Interactive
 In this mode, the browser is opened on the login page of the selected
 Slack Workspace.
 
-=== Email (automatic)
-Automated login, you need to enter your Email and Password, and then
+=== Automatic
+Automatic login only works with Email/Password login, you need to enter your Email and Password, and then
 Slackauth will use a headless browser to login for you.
 
 image::images/auth/automatic_login_8.png[Automatic Login]
 
-=== Google
-Google authentication requires the Chrome compatible browser that you
-usually use for your day-to-day tasks.  The following browsers are
-supported:
+=== User Browser
+This method is identical to Interactive login with the only difference
+being - it opens the selected browser with the user profile loaded to
+avoid bot detection, which is necessary for Google Authentication.
 
-* Google Chrome
-* Brave
-* Microsoft Edge
-* Chromium.
+When selected, you will be offered to choose one of the browsers
+installed on your system.  Pick one you like the most.
 
+image::images/auth/browser_selection_8.png[Browser Selection]
 
-To log in with Google do the following:
+To log in with Google Authentication, do the following:
 
 . If your current browser is open, close it completely (Press Alt+F4
   on Windows, or in Linux; press Cmd+Q on MacOS).
-. Choose "Google" in the EZ-Login method selection.  The browser will
-  open on the Slack Workspace login screen.
+. Choose "User Browser" in the EZ-Login method selection.
+. Choose any browser on the "Detected browsers" selection screen.
+. The browser will open on the Slack Workspace login screen.
 . Click "Google" button and login with your Google Account.
 . Wait for the Slack to login.  The Slackdump will automatically "click"
   the "open Slack in your browser" and close the browser.
 . You're authenticated.
 
-=== Apple
-See "Email (manual)".
-
-=== Login with Single-Sign-On
-See "Email (manual)".
-
-=== Other
-See "Email (manual)".
-
 == Supported browsers
 For rod, only Chromium family browsers are supported:
 
+* Chromium;
 * Google Chrome;
 * Brave;
-* Microsoft Edge;
-* Chromium.
+* Microsoft Edge.
+
 
 For playwright:
 
-* Firefox
-* Chromium
+* Firefox;
+* Chromium.
 
 Unsupported browsers:
 - Every other browser not listed above.
 
-= Advanced topics
+== Advanced topics
 
-== Using playwright instead of rod
+=== Using playwright instead of rod
 To use playwright instead of rod, use the `-legacy-browser` flag.  For
 example to start playwright's Firefox browser in v2:
 
