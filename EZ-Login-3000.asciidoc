@@ -112,10 +112,16 @@ Unsupported browsers:
 
 == Using playwright instead of rod
 To use playwright instead of rod, use the `-legacy-browser` flag.  For
-example to start playwright's Firefox browser:
+example to start playwright's Firefox browser in v2:
 
 [source,sh]
 ----
 slackdump -legacy-browser -browser firefox -list-users
 ----
 
+To do the same in v3:
+
+[source,sh]
+----
+slackdump workspace new -browser firefox -legacy-browser <your workspace name>
+----
