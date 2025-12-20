@@ -12,24 +12,11 @@ NOTE: You will need Linux, macOS or Windows to use EZ-Login 3000.
 
 == The High level login process
 
-=== Slackdump v2.X.X
-
-. Run slackdump.
-. Choose the desired dump mode and enter required parameters.  Once
-  finished, Slackdump will execute.  If you're already logged in,
-  this is the last step.  If you haven't logged in yet, continue.
-. Type in the name or URL of your Slack Workspace.
-. Go to <<login-flow,Login Flow>>
-
-=== For Slackdump v3.X.X
-
 . Run the following command to login into new workspace:
-[source]
+[source,sh]
+----
 slackdump workspace new <workspace_name>
-
-. Go to <<login-flow,Login Flow>>
-
-=== Login Flow
+----
 
 . Select EZ-Login Method.
    * if automatic mode is selected, enter your email and password.
@@ -39,7 +26,6 @@ slackdump workspace new <workspace_name>
      automatically in an invisible browser (on Windows, you may see an
      empty window for the duration of the login).
 . Slackdump executes.
-
 
 There are several ways of authentication, which are covered below.
 
@@ -83,12 +69,28 @@ To log in with Google Authentication, do the following:
   the "open Slack in your browser" and close the browser.
 . You're authenticated.
 
+=== QR Code
+QR Code allows one to log in using the "Mobile Sign In" option in the already
+logged in slack client.
+
+1. In Slackdump menu, choose Workspace ==> New ==> Login In Browser;
+2. Type the workspace name, or paste a workspace URL;
+3. Choose "QR Code", and press Enter;
+4. In Slack, click the Workspace name, then chose "Sign in on mobile". This
+   provides a QR code that can be used for sign-in.
+5. Right click the QR code and choose "Copy image URL".
+6. Paste it into Slackdump QR Code image prompt.
+7. Press Enter.
+
+A browser will open for a short period of time, and the credentials will be
+captured and saved.
+
 == Supported browsers
 For rod, only Chromium family browsers are supported:
 
+* Brave;
 * Chromium;
 * Google Chrome;
-* Brave;
 * Microsoft Edge.
 
 
